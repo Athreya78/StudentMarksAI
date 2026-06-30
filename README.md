@@ -1,2 +1,7 @@
 # StudentMarksAI
-This project tells about the students marks and performance
+project name
+objective
+techonology
+features
+how to run
+screenshots
